@@ -11,7 +11,7 @@ import PageTransition from "@/components/page-transition"
 import ScrollProgress from "@/components/scroll-progress"
 import FloatingActionButton from "@/components/floating-action-button"
 import CookieConsent from "@/components/cookie-consent"
-import { Analytics } from "@vercel/analytics/next"
+//mimport { Analytics } from "@vercel/analytics/next"
 // Temporarily remove problematic components
 // import KeyboardShortcuts from "@/components/keyboard-shortcuts"
 // import UIInteractions from "@/components/ui-interactions"
